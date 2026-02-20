@@ -1,0 +1,94 @@
+body{
+    background-color:rgb(236, 236, 236);
+}
+header{
+    background-color: white;
+   
+}
+header th{
+    color: rgb(142, 18, 18);
+    font-family: 'Barlow Condensed', sans-serif;
+}
+table{
+    background-color: white;
+}
+.header{
+    display: flex;
+    align-items: left;
+   
+}
+
+th{
+    padding: 15px 25px;
+}
+h3{
+     font-family: Georgia, serif;
+     text-align: center;
+}
+
+.cabecera{
+    width: 100%;
+    padding: 15px 15px;
+}
+ 
+.cabecera img{
+    height: 300px;
+
+}
+
+.cabecera img:not(.mini):hover{
+    transform: scale(1.07);
+    filter: brightness(80%);
+}
+a{
+    color: rgb(142, 18, 18) ;
+}
+.cabecera td{
+    padding: 30px;
+}
+
+.encabezado{
+    background-color: rgb(167, 44, 44);
+    color: white;
+}
+.cabecera img.mini{
+    height: 50px !important;
+    display: block;
+    margin-top: 15px;
+}
+.mini:hover{
+    transform: none;
+    filter: none;
+    box-shadow: none;
+}
+.reseña{
+    font-size: 18px;   
+    text-align: justify;
+    line-height: 1.6; }
+
+.slider img{
+    width: 320px;
+   
+
+}
+.slider {
+    width: 600px;        
+    overflow-x: auto;    
+    display: block;     
+    white-space: nowrap;
+    margin: 40px auto;
+}
+
+.slider td {
+    display: inline-block;
+}
+
+.contacto{
+    width: 100%;
+     background-color: rgb(142, 18, 18);
+     color: white;
+     font-size: 18px;
+}
+.contacto img{
+    width: 290px;
+}
